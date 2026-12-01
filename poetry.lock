@@ -329,14 +329,14 @@ pyflakes = ">=4.0.0,<4.1.0"
 
 [[package]]
 name = "flake8-black"
-version = "0.4.0"
+version = "0.5.0"
 description = "flake8 plugin to call black as a code style validator"
 optional = false
-python-versions = ">=3.9"
+python-versions = ">=3.10"
 groups = ["dev"]
 files = [
-    {file = "flake8_black-0.4.0-py3-none-any.whl", hash = "sha256:288762d0c9ea065782d87eeecbcc20c69079d17fe1d0f0445f0eb0b0ffb80c39"},
-    {file = "flake8_black-0.4.0.tar.gz", hash = "sha256:bf226868f695dee48d55ff6d7747e900709bfd6f605b7a378c70e711e3fc26cb"},
+    {file = "flake8_black-0.5.0-py3-none-any.whl", hash = "sha256:28c16f3c5421d1831ce27177926dbaa1d6d460da475afdcd230d409c35495ae7"},
+    {file = "flake8_black-0.5.0.tar.gz", hash = "sha256:7b71a1ae3eff428014d4cee8b9e8ea38f384f60bde89f0dad5882f2f9ed72469"},
 ]
 
 [package.dependencies]
@@ -577,14 +577,14 @@ files = [
 
 [[package]]
 name = "packaging"
-version = "23.2"
+version = "26.4"
 description = "Core utilities for Python packages"
 optional = false
-python-versions = ">=3.7"
+python-versions = ">=3.10"
 groups = ["main", "dev"]
 files = [
-    {file = "packaging-23.2-py3-none-any.whl", hash = "sha256:8c491190033a9af7e1d931d0b5dacc2ef47509b34dd0de67ed209b5203fc88c7"},
-    {file = "packaging-23.2.tar.gz", hash = "sha256:048fb0e9405036518eaaf48a55953c750c11e1a1b68e0dd1a9d62ed0c092cfc5"},
+    {file = "packaging-26.4-py3-none-any.whl", hash = "sha256:81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2"},
+    {file = "packaging-26.4.tar.gz", hash = "sha256:c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a"},
 ]
 
 [[package]]
@@ -754,18 +754,18 @@ semver = ">=2.8.1"
 
 [[package]]
 name = "pulumi-checkly"
-version = "2.14.0"
+version = "3.0.0"
 description = "A Pulumi package for creating and managing Checkly monitoring resources."
 optional = false
 python-versions = ">=3.9"
 groups = ["main"]
 files = [
-    {file = "pulumi_checkly-2.14.0-py3-none-any.whl", hash = "sha256:a3e2df4dd58dd748bc63f0fdb371b5bdc074c080cf723c88d56c1c30bfa60bc8"},
-    {file = "pulumi_checkly-2.14.0.tar.gz", hash = "sha256:d73c0618dafc383e35050f4930f89311c9840ef61a12f35132ab27c3e060dce3"},
+    {file = "pulumi_checkly-3.0.0-py3-none-any.whl", hash = "sha256:432683547709153296aca2b0e202aedfd738b6d46be6f3e4f89118707676c63a"},
+    {file = "pulumi_checkly-3.0.0.tar.gz", hash = "sha256:a7e1a38e36acb9c41e8bca8fbc78c3c85aede55924c714de0a5a3f852c36833a"},
 ]
 
 [package.dependencies]
-parver = ">=0.2.1"
+packaging = ">=24.0"
 pulumi = ">=3.0.0,<4.0.0"
 semver = ">=2.8.1"
 typing-extensions = {version = ">=4.11,<5", markers = "python_version < \"3.11\""}
