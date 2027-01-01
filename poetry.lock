@@ -754,14 +754,14 @@ semver = ">=2.8.1"
 
 [[package]]
 name = "pulumi-checkly"
-version = "3.0.0"
+version = "3.2.0"
 description = "A Pulumi package for creating and managing Checkly monitoring resources."
 optional = false
 python-versions = ">=3.9"
 groups = ["main"]
 files = [
-    {file = "pulumi_checkly-3.0.0-py3-none-any.whl", hash = "sha256:432683547709153296aca2b0e202aedfd738b6d46be6f3e4f89118707676c63a"},
-    {file = "pulumi_checkly-3.0.0.tar.gz", hash = "sha256:a7e1a38e36acb9c41e8bca8fbc78c3c85aede55924c714de0a5a3f852c36833a"},
+    {file = "pulumi_checkly-3.2.0-py3-none-any.whl", hash = "sha256:18530413b239e99dd27602e12dceaae132629fb77923fda87c5ab6778a0e8a02"},
+    {file = "pulumi_checkly-3.2.0.tar.gz", hash = "sha256:7ee4361cc0a53715aa3b15882d08f813fc2b925179561dd29c59df252430b950"},
 ]
 
 [package.dependencies]
